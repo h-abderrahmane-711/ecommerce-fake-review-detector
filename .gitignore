@@ -1,0 +1,22 @@
+﻿# Virtual environments & installers
+nlp_env/
+.venv/
+venv/
+env/
+*.whl
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Intermediate training checkpoints & logs
+w5_models/distilbert_ckpt/
+**/checkpoint-*/
+**/runs/
+**/logs/
+
+# Temporary outputs & OS files
+batch_predictions.csv
+.DS_Store
+Thumbs.db
